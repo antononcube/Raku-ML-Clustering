@@ -1,38 +1,35 @@
 {
-  "name": "ML::Clustering",
-  "description": "Raku package for machine learning clustering algorithms",
-  "version": "0.2.0",
-  "perl": "6.d",
-  "authors": [
-    "Anton Antonov"
-  ],
-  "auth": "zef:antononcube",
-  "depends": [
-    "Math::DistanceFunctions:auth<zef:antononcube>:ver<0.1.1+>",
-    "Data::TypeSystem:auth<zef:antononcube>:ver<0.1.5+>"
-  ],
-  "build-depends": [],
-  "test-depends": [
-    "Data::Generators:auth<zef:antononcube>:ver<0.1.4+>"
-  ],
-  "provides": {
-    "ML::Clustering": "lib/ML/Clustering.rakumod",
-    "ML::Clustering::KMeans": "lib/ML/Clustering/KMeans.rakumod"
-  },
-  "resources": [
-  ],
-  "license": "Artistic-2.0",
-  "tags": [
-    "Bi-sectional K-means",
-    "K-means",
-    "ML",
-    "clustering",
-    "clusters",
-    "machine learning",
-    "unsupervised learning",
-    "unsupervised machine learning",
-    "unsupervised"
-  ],
-  "api": "1",
-  "source-url": "https://github.com/antononcube/Raku-ML-Clustering.git"
+    "name": "ML::Clustering",
+    "description": "Raku package for machine learning clustering algorithms",
+    "version": "0.2.1",
+    "authors": [
+        "Anton Antonov"
+    ],
+    "auth": "zef:antononcube",
+    "depends": [
+        "Math::DistanceFunctions:auth<zef:antononcube>:ver<0.1.1+>",
+        "Data::TypeSystem:auth<zef:antononcube>:ver<0.1.5+>"
+    ],
+    "build-depends": [],
+    "test-depends": [
+        "Data::Generators:auth<zef:antononcube>:ver<0.1.4+>"
+    ],
+    "provides": {
+        "ML::Clustering": "lib/ML/Clustering.rakumod",
+        "ML::Clustering::KMeans": "lib/ML/Clustering/KMeans.rakumod"
+    },
+    "license": "Artistic-2.0",
+    "tags": [
+        "Bi-sectional K-means",
+        "K-means",
+        "ML",
+        "clustering",
+        "clusters",
+        "machine learning",
+        "unsupervised learning",
+        "unsupervised machine learning",
+        "unsupervised"
+    ],
+    "api": "1",
+    "source-url": "https://github.com/antononcube/Raku-ML-Clustering.git"
 }
