@@ -4,7 +4,7 @@ use v6.d;
 unit module ML::Clustering;
 
 use ML::Clustering::KMeans;
-
+use Data::TypeSystem;
 
 #------------------------------------------------------------
 #| Find clusters using the K-means algorithm.
@@ -43,6 +43,9 @@ our sub find-clusters(@points, $k, *%args) is export {
     }
 
     if $method.lc ∈ <kmeans k-means> {
+        die 'The method k-means works only with numerical vectors of the same length.'
+        unless is-reshapable(@points, iterable-type => Positional, record-type => Positional);
+
         return ML::Clustering::KMeans.find-clusters(@points, $k, |%args.grep({ $_.key ne 'method' }).Hash );
     } else {
         die 'Do not know what to do with the given method.'
