@@ -46,4 +46,8 @@ is @cls ~~ Positional && @cls.elems == 2, True, 'Result shape';
 ## 8
 ok k-means(@data, 2, distance-function => 'Cosine', prop => 'ClusterLabels');
 
+## 9
+dies-ok {find-clusters(['rending', 'crafting'], 2, methd => 'k-means', distance-function => { $^x.comb (-) $^y.comb }, prop => 'ClusterLabels')},
+        'expected failure of K-means for non-numeric data';
+
 done-testing;
