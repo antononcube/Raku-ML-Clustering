@@ -16,7 +16,7 @@ class ML::Clustering::KMeans
                          :$precision-goal is copy = 6,
                          :$learning-parameter is copy = 0.01,
                          :$min-reassignment-fraction is copy = 0.005,
-                         :$prop is copy = 'Clusters') {
+                         :properties(:$prop) is copy = 'Clusters') {
 
         # Process arguments
         if !$typeSystem.has-homogeneous-shape(@inputs) {
